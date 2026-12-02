@@ -1,0 +1,598 @@
+@import url("https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --clinic-blue: #087f8c;
+  --clinic-blue-dark: #075c68;
+  --clinic-ink: #20343b;
+  --clinic-muted: #60747a;
+  --clinic-pale: #eff8f8;
+  --clinic-white: #fff;
+  --clinic-shadow: 0 12px 32px rgba(27, 73, 81, .1);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--clinic-ink);
+  background: #f7fbfb;
+  font-family: "Tajawal", "Segoe UI", Tahoma, sans-serif;
+}
+
+.na {
+  min-height: 68px;
+  background: var(--clinic-blue);
+  box-shadow: 0 3px 14px rgba(7, 92, 104, .16);
+}
+
+.na .container-fluid {
+  max-width: 1200px;
+  min-height: 68px;
+}
+
+.na .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+  color: var(--clinic-white);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .75);
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+}
+
+.language-toggle {
+  margin-inline-start: .5rem;
+}
+
+.na .navbar-brand:hover,
+.na .nav-link:hover,
+.na .nav-link:focus {
+  color: #e4ffff !important;
+}
+
+.na .nav-link {
+  color: rgba(255, 255, 255, .9) !important;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.na .nav-link.active {
+  color: var(--clinic-white) !important;
+  text-decoration: underline;
+  text-decoration-color: var(--clinic-white);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .4em;
+}
+
+@media (min-width: 992px) {
+  .na .navbar-nav {
+    flex-wrap: nowrap;
+  }
+
+  .na .nav-link {
+    padding-inline: .5rem;
+  }
+}
+
+.na .navbar-toggler {
+  border-color: rgba(255, 255, 255, .55);
+}
+
+.na .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+main {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 2rem auto 3rem;
+  flex: 1;
+}
+
+.page-title {
+  margin: 0 0 1.5rem;
+  color: var(--clinic-blue-dark);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 750;
+  text-align: center;
+}
+
+.hero-panel {
+  padding: clamp(2rem, 7vw, 5rem) 1rem;
+  border: 1px solid #d5eceb;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, #e8f7f5, #fff 75%);
+}
+
+.hero-panel .page-title {
+  margin: .75rem 0;
+}
+
+.eyebrow {
+  color: var(--clinic-blue);
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+.hero-panel .intro {
+  margin: 0 auto 1.5rem;
+}
+
+.hero-panel .btn + .btn {
+  margin-inline-start: .5rem;
+}
+
+.feature-grid,
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.feature-card,
+.service-card {
+  padding: 1.5rem;
+  border: 1px solid #e0eeee;
+  border-radius: 1rem;
+  background: var(--clinic-white);
+  box-shadow: var(--clinic-shadow);
+}
+
+.feature-icon,
+.payment-icon {
+  display: inline-grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: .75rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--clinic-blue-dark);
+  background: #e4f4f4;
+  font-size: 1.35rem;
+}
+
+.feature-card h2,
+.service-card h2 {
+  color: var(--clinic-blue-dark);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.feature-card p,
+.service-card p {
+  margin: 0;
+  color: var(--clinic-muted);
+  line-height: 1.7;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.service-card .service-price {
+  margin-top: auto;
+  color: var(--clinic-blue-dark);
+  font-size: 1.15rem;
+  font-weight: 750;
+}
+
+.demo-notice {
+  margin-bottom: 1.5rem;
+}
+
+.home-image {
+  max-height: 300px;
+}
+
+.clinic-photo {
+  min-height: 320px;
+  max-height: 420px;
+  object-position: center 58%;
+}
+
+.intro {
+  max-width: 700px;
+  margin: -0.75rem auto 2rem;
+  color: var(--clinic-muted);
+  text-align: center;
+  line-height: 1.7;
+}
+
+.card-group {
+  gap: 1.25rem;
+}
+
+.card-group > .card {
+  overflow: hidden;
+  border: 1px solid #e0eeee;
+  border-radius: 1rem !important;
+  box-shadow: var(--clinic-shadow);
+}
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-title {
+  color: var(--clinic-blue-dark);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.card-text {
+  color: var(--clinic-muted);
+  line-height: 1.7;
+}
+
+.content-panel {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid #e0eeee;
+  border-radius: 1rem;
+  background: var(--clinic-white);
+  box-shadow: var(--clinic-shadow);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border-radius: .75rem;
+  box-shadow: var(--clinic-shadow);
+}
+
+.table {
+  min-width: 480px;
+  margin: 0;
+  background: var(--clinic-white);
+}
+
+.table thead th {
+  color: var(--clinic-blue-dark);
+  background: #e4f4f4;
+}
+
+.form-label {
+  color: var(--clinic-ink);
+  font-weight: 650;
+}
+
+.form-control,
+.form-select {
+  min-height: 46px;
+  border-color: #cbdede;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--clinic-blue);
+  box-shadow: 0 0 0 .2rem rgba(8, 127, 140, .15);
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--clinic-blue);
+  --bs-btn-border-color: var(--clinic-blue);
+  --bs-btn-hover-bg: var(--clinic-blue-dark);
+  --bs-btn-hover-border-color: var(--clinic-blue-dark);
+  --bs-btn-active-bg: var(--clinic-blue-dark);
+  --bs-btn-active-border-color: var(--clinic-blue-dark);
+}
+
+.contact-image {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  max-height: 490px;
+  border-radius: .75rem;
+  object-fit: cover;
+}
+
+.location-image {
+  min-height: 230px;
+  max-height: 280px;
+}
+
+.clinic-details p {
+  overflow-wrap: anywhere;
+}
+
+.payment-panel {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-intro {
+  margin-bottom: 2rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border: 1px solid #d5eceb;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #e8f7f5, #fff 80%);
+  text-align: center;
+}
+
+.page-intro .page-title {
+  margin: .5rem 0;
+}
+
+.page-kicker,
+.status-label {
+  color: var(--clinic-blue);
+  font-size: .9rem;
+  font-weight: 750;
+}
+
+.page-intro .intro {
+  margin: .5rem auto 0;
+}
+
+.contact-option-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contact-option-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #e0eeee;
+  border-radius: 1rem;
+  background: var(--clinic-white);
+  box-shadow: var(--clinic-shadow);
+}
+
+.contact-option-card h2 {
+  margin: .35rem 0 .65rem;
+  color: var(--clinic-blue-dark);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.contact-option-card p,
+.contact-option-card .contact-setup {
+  display: block;
+  min-height: 2.5rem;
+  margin: 0 0 .75rem;
+  color: var(--clinic-muted);
+  overflow-wrap: anywhere;
+}
+
+.option-icon {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--clinic-blue-dark);
+  background: #e4f4f4;
+  font-size: 1.2rem;
+}
+
+.contact-action {
+  color: var(--clinic-blue-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-action:hover {
+  text-decoration: underline;
+}
+
+.hours-panel {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.message-panel {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.message-heading p,
+.payment-hero p,
+.payment-step p,
+.payment-status p,
+.payment-help p {
+  color: var(--clinic-muted);
+  line-height: 1.7;
+}
+
+.message-image {
+  min-height: 200px;
+  max-height: 270px;
+}
+
+.payment-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.payment-hero {
+  padding: clamp(1.75rem, 5vw, 3rem);
+  border: 1px solid #d5eceb;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #e8f7f5, #fff 80%);
+  text-align: center;
+}
+
+.payment-hero .page-title {
+  margin-bottom: .75rem;
+}
+
+.payment-hero p {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.payment-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.payment-step {
+  padding: 1.35rem;
+  border: 1px solid #e0eeee;
+  border-radius: 1rem;
+  background: var(--clinic-white);
+  box-shadow: var(--clinic-shadow);
+}
+
+.payment-step > span {
+  display: inline-block;
+  margin-bottom: .75rem;
+  color: var(--clinic-blue);
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.payment-step h2 {
+  color: var(--clinic-blue-dark);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.payment-step p {
+  margin-bottom: 0;
+}
+
+.payment-status {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 1rem;
+  border-inline-start: 5px solid var(--clinic-blue);
+}
+
+.payment-status-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #e4f4f4;
+  font-size: 1.3rem;
+}
+
+.payment-status p {
+  margin-bottom: .75rem;
+}
+
+.payment-help {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.payment-help p {
+  max-width: 620px;
+  margin: 0;
+}
+
+.payment-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.payment-icon {
+  color: #157347;
+  background: #e4f4ea;
+}
+
+.payment-placeholder {
+  margin: 1rem 0 0;
+  color: var(--clinic-muted);
+}
+
+.send-link {
+  margin-top: .5rem;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.notice {
+  padding: 1rem;
+  border: 1px solid #b9dddd;
+  border-radius: .75rem;
+  color: var(--clinic-blue-dark);
+  background: var(--clinic-pale);
+  line-height: 1.6;
+}
+
+.form-feedback {
+  min-height: 1.5rem;
+  margin: .75rem 0 0;
+  color: var(--clinic-blue-dark);
+  font-weight: 650;
+}
+
+.site-footer {
+  padding: 1rem;
+  color: var(--clinic-white);
+  background: var(--clinic-blue-dark);
+  text-align: center;
+}
+
+.site-footer a {
+  color: var(--clinic-white);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  main {
+    margin-top: 1.5rem;
+  }
+
+  .card-group {
+    flex-direction: column;
+  }
+
+  .card-img-top {
+    height: 230px;
+  }
+
+  .feature-grid,
+  .services-grid,
+  .contact-option-grid,
+  .payment-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .hours-panel,
+  .message-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-help {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .language-toggle {
+    margin: .5rem 0;
+  }
+}
